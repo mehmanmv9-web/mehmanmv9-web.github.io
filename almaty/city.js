@@ -159,7 +159,7 @@ function buildCell(i,j){const k=i+','+j,g=new Geo(),L=leafSet(),grp=new THREE.Gr
  if(homePos&&Math.floor(homePos.x/100)===i&&Math.floor(homePos.z/100)===j)baseYard(g,k,L);
 
  for(let n=0;n<150;n++){const a=rnd(i*91+j*17+n*1.31),b=rnd(i*13+j*57+n*2.17),x=(i+a)*100,z=(j+b)*100;if(blocked(x,z))continue;const q=nearest(x,z,false,0);if(q&&q.d<q.s.w/2+.7)continue;if(homePos&&Math.abs(x-homePos.x-19)<21&&Math.abs(z-homePos.z)<30)continue;const s=.35+rnd(n+i)*.5,y=height(x,z);for(const o of [0,1.05,2.1])L.T.card(x,y+s*.42,z,s*2,s,o+a*3,0,0,1,0,.8+b*.35)}
- if(g.lamps)(cell.lamps||(cell.lamps=[])).push(...g.lamps);if(!g.empty||g.gl)grp.add(...g.meshes());addLeaves(grp,L);scene.add(grp)}
+ cell.walls=g.walls;if(g.lamps)(cell.lamps||(cell.lamps=[])).push(...g.lamps);if(!g.empty||g.gl)grp.add(...g.meshes());addLeaves(grp,L);scene.add(grp)}
 const carPaint=['#e9eaea','#1d2226','#8f979b','#b9bfc2','#28425f','#7c2424','#4f5a4b','#c8b99a','#d9d9d4','#3a3f44'];
 function park(x,z,ry,cell,sd,kind,color){kind=kind||['sedan','suv','hatch','sedan','boxy','van','suv','pickup'][Math.floor(rnd(sd+5)*8)];color=color||carPaint[Math.floor(rnd(sd+8)*carPaint.length)];const o={mesh:vehicle(color,kind),yaw:ry,cell,parked:true};scene.add(o.mesh);setPos(o.mesh,x,z,ry);parked.push(o);return o}
 function windowsRow(){}
