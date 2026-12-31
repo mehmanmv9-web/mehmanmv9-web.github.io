@@ -1,0 +1,12 @@
+© OpenStreetMap contributors, ODbL 1.0: https://www.openstreetmap.org/copyright
+Mapzen Terrain Tiles, NASA/NGA SRTM and other providers: https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Three.js (MIT): https://github.com/mrdoob/three.js
+Original music: generated specifically for this prototype using Sound.
+Game models, garages, booths, interiors, character appearance and traffic simulation are fictional/procedural. OSM footprints are a map reference, not architectural plans.
+
+PeerJS (MIT): https://github.com/peers/peerjs
+Cafes, police, fire, pharmacy, bank, clinic and gym locations listed in extraPlaces are fictional.
+Characters and motion: Microsoft Rocketbox Avatar Library, (c) 2020 Microsoft, MIT License, see ROCKETBOX_LICENSE.txt: https://github.com/microsoft/Microsoft-Rocketbox
+Sports car: 'Car Concept', Khronos Group, based on a CC0 model by Unity Fan, CC BY 4.0, simplified and recoloured: https://github.com/KhronosGroup/glTF-Sample-Assets
+Textures: ambientCG (CC0). Sky: Poly Haven kloppenheim_06_puresky (CC0).
+Interior wood and stone: ambientCG Wood092, Wood094, Wood095, Bricks102 (CC0).
