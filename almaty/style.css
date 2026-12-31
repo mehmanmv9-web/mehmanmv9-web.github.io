@@ -42,3 +42,4 @@ body[data-mode=drive] .bottom-right{flex-direction:column}body[data-mode=drive] 
 .heroes{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin:10px 0}.hero{padding:0;border:2px solid #ffffff22;border-radius:10px;background:#0d1417;overflow:hidden;aspect-ratio:.8}.hero img{width:100%;height:100%;object-fit:cover;display:block}.hero.on{border-color:#ffe08a}#creator .dialog{width:min(620px,100%)}#hornBtn{display:none}body[data-mode=drive] #hornBtn{display:flex;position:absolute;right:206px;bottom:58px}
 
 body[data-mode=air] .speed{display:block}body[data-mode=air] #jumpBtn,body[data-mode=air] #gearBtn,body[data-mode=air] #taxiBtn,body[data-mode=air] #transportBtn,body[data-mode=air] #flyBtn,body[data-mode=drive] #flyBtn,body[data-mode=heli] #flyBtn,body[data-mode=in] #flyBtn{display:none}
+body[data-mode=drive] #tkBtn,body[data-mode=heli] #tkBtn,body[data-mode=in] #tkBtn{display:none}#tkBtn.on{background:#1d7f94;border-color:#8be9ff}

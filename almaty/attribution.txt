@@ -10,3 +10,5 @@ Characters and motion: Microsoft Rocketbox Avatar Library, (c) 2020 Microsoft, M
 Sports car: 'Car Concept', Khronos Group, based on a CC0 model by Unity Fan, CC BY 4.0, simplified and recoloured: https://github.com/KhronosGroup/glTF-Sample-Assets
 Textures: ambientCG (CC0). Sky: Poly Haven kloppenheim_06_puresky (CC0).
 Interior wood and stone: ambientCG Wood092, Wood094, Wood095, Bricks102 (CC0).
+
+Land use and additional building outlines: traced from the raster of the Almaty General Plan 2040 (Government of Kazakhstan decree No. 349, 3 May 2023), georeferenced tiles by kuatro: https://github.com/kuatro/almaty-genplan-2040

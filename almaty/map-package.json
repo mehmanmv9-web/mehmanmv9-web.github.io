@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "mapVersion": "2026.12.31.5",
+  "mapVersion": "2026.12.31.8",
   "sectorSizeMeters": 500,
   "sectorCount": 182,
-  "vertices": 1668834,
-  "unpackedMeshBytes": 38383182,
+  "vertices": 1788174,
+  "unpackedMeshBytes": 41128002,
   "source": "OpenStreetMap and Mapzen/SRTM",
   "worldBounds": [
     76.872,
